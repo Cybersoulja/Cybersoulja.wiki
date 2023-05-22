@@ -1,4 +1,2 @@
-Welcome to the Cybersoulja wiki!
+# ### Welcome to the Cybersoulja wiki!
 
-* [DatBoyKevo](twitter.com/DatBoyKevo)
-* 
